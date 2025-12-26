@@ -1,0 +1,25 @@
+{
+  "name": "@workspace/utils",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "typecheck": "tsc --noEmit",
+    "clean": "rimraf node_modules dist .turbo"
+  },
+  "devDependencies": {
+    "@workspace/tsconfig": "workspace:*",
+    "tsdown": "catalog:cli",
+    "typescript": "catalog:cli"
+  }
+}

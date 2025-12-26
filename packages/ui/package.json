@@ -1,0 +1,34 @@
+{
+  "name": "@workspace/ui",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./globals.css": "./src/styles/globals.css",
+    "./lib/*": "./src/lib/*.ts",
+    "./components/*": "./src/components/*.tsx",
+    "./hooks/*": "./src/hooks/*.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "clean": "rimraf node_modules"
+  },
+  "dependencies": {
+    "@base-ui/react": "catalog:frontend",
+    "@fontsource-variable/noto-sans-thai": "catalog:frontend",
+    "class-variance-authority": "catalog:frontend",
+    "clsx": "catalog:frontend",
+    "lucide-react": "catalog:frontend",
+    "react": "catalog:frontend",
+    "react-dom": "catalog:frontend",
+    "shadcn": "catalog:frontend",
+    "tailwind-merge": "catalog:frontend",
+    "tw-animate-css": "catalog:frontend"
+  },
+  "devDependencies": {
+    "@types/react": "catalog:frontend",
+    "@types/react-dom": "catalog:frontend",
+    "@workspace/tsconfig": "workspace:*",
+    "tailwindcss": "catalog:frontend",
+    "typescript": "catalog:cli"
+  }
+}

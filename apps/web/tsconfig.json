@@ -1,0 +1,13 @@
+{
+  "extends": "@workspace/tsconfig/react.json",
+  "compilerOptions": {
+    "types": ["./worker-configuration.d.ts", "node", "vite/client"],
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"],
+      "@workspace/ui/*": ["../../packages/ui/src/*"]
+    }
+  },
+  "include": ["**/*.ts", "**/*.tsx"],
+  "exclude": ["node_modules", "dist"]
+}

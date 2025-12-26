@@ -1,0 +1,29 @@
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "typecheck": "turbo run typecheck",
+    "lint": "oxlint",
+    "format": "oxfmt --write .",
+    "format:check": "oxfmt --check .",
+    "clean": "turbo run clean && rimraf node_modules .turbo",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "husky": "catalog:cli",
+    "lint-staged": "catalog:cli",
+    "oxfmt": "catalog:cli",
+    "oxlint": "catalog:cli",
+    "oxlint-tsgolint": "catalog:cli",
+    "rimraf": "catalog:cli",
+    "turbo": "catalog:cli"
+  },
+  "lint-staged": {
+    "**/*.{js,mjs,cjs,jsx,ts,mts,cts,tsx,vue,astro,svelte}": "oxlint",
+    "**/*.{js,mjs,cjs,jsx,ts,mts,cts,tsx,vue,astro,svelte,toml,json,jsonc,yml,yaml,html,css,scss,md,mdx}": "oxfmt --write"
+  },
+  "packageManager": "pnpm@10.28.2"
+}

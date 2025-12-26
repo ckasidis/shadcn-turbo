@@ -1,0 +1,47 @@
+{
+  "name": "web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev --port 3000",
+    "build": "vite build",
+    "clean": "rimraf node_modules dist .turbo .tanstack .wrangler",
+    "serve": "vite preview",
+    "test": "vitest run",
+    "deploy": "pnpm run build && wrangler deploy",
+    "preview": "pnpm run build && vite preview",
+    "cf-typegen": "wrangler types",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@tanstack/react-devtools": "catalog:frontend",
+    "@tanstack/react-form": "catalog:frontend",
+    "@tanstack/react-form-devtools": "catalog:frontend",
+    "@tanstack/react-query": "catalog:frontend",
+    "@tanstack/react-query-devtools": "catalog:frontend",
+    "@tanstack/react-router": "catalog:frontend",
+    "@tanstack/react-router-devtools": "catalog:frontend",
+    "@tanstack/react-router-ssr-query": "catalog:frontend",
+    "@tanstack/react-start": "catalog:frontend",
+    "@workspace/ui": "workspace:*",
+    "lucide-react": "catalog:frontend",
+    "react": "catalog:frontend",
+    "react-dom": "catalog:frontend"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "catalog:frontend",
+    "@tailwindcss/vite": "catalog:frontend",
+    "@tanstack/devtools-vite": "catalog:frontend",
+    "@types/node": "catalog:server",
+    "@types/react": "catalog:frontend",
+    "@types/react-dom": "catalog:frontend",
+    "@vitejs/plugin-react": "catalog:frontend",
+    "@workspace/tsconfig": "workspace:*",
+    "@workspace/ui": "workspace:*",
+    "tailwindcss": "catalog:frontend",
+    "typescript": "catalog:cli",
+    "vite": "catalog:cli",
+    "vite-tsconfig-paths": "catalog:frontend",
+    "wrangler": "catalog:cli"
+  }
+}
