@@ -17,7 +17,7 @@ catalogs:
     vite: ^7.3.1
     wrangler: ^4.63.0
   frontend:
-    "@base-ui/react": catalog:frontend
+    "@base-ui/react": ^1.1.0
     "@cloudflare/vite-plugin": ^1.23.1
     "@fontsource-variable/noto-sans-thai": ^5.2.8
     "@tailwindcss/vite": ^4.1.18
